@@ -240,6 +240,34 @@
         "minResourceVersion": "1.0.3",
         "resourceFormat": 1,
         "changelogs": {
+          "en-us": "### Score records\n\n- Fixed❝Hosts and guests now save Campaign score records locally on their own devices. Pure Arcade and Versus matches are not recorded.\n\n### Text chat and stickers\n\n- Adjusted❝The saved sticker limit is now 500. Duplicates are still recognized when the limit is reached.",
+          "de": "### Punkteverlauf\n\n- Behoben❝Gastgeber und Gäste speichern ihre Punktestände aus dem Kampagnenmodus jetzt jeweils lokal. Reine Arcade- und Versus-Spiele werden nicht aufgezeichnet.\n\n### Textchat und Sticker\n\n- Angepasst❝Das Limit für gespeicherte Sticker liegt jetzt bei 500. Auch bei erreichtem Limit werden Duplikate weiterhin erkannt.",
+          "fr": "### Historique des scores\n\n- Correction❝L’hôte et les invités enregistrent désormais localement leurs propres scores du mode Campagne. Les parties Arcade et Versus ne sont pas enregistrées.\n\n### Chat textuel et autocollants\n\n- Ajustement❝La limite d’autocollants enregistrés passe à 500. Une fois la limite atteinte, les doublons restent détectés.",
+          "it": "### Storico dei punteggi\n\n- Corretto❝Ora host e ospiti salvano localmente i propri punteggi della modalità Campagna. Le partite Arcade e Versus non vengono registrate.\n\n### Chat di testo e adesivi\n\n- Modificato❝Il limite degli adesivi salvati passa a 500. Al raggiungimento del limite, i duplicati vengono ancora riconosciuti.",
+          "ko-kr": "### 점수 기록\n\n- 수정❝이제 호스트와 게스트가 각자 기기에 캠페인 모드의 점수 기록을 저장합니다. 아케이드나 대결 모드의 경기는 기록되지 않습니다.\n\n### 텍스트 채팅과 스티커\n\n- 조정❝저장한 스티커의 최대 수가 500개로 늘어났습니다. 한도에 도달해도 중복된 스티커는 계속 인식됩니다.",
+          "es": "### Historial de puntuaciones\n\n- Corregido❝Ahora el anfitrión y los invitados guardan localmente sus propios registros de puntuación del modo Campaña. Las partidas de Arcade y Versus no se registran.\n\n### Chat de texto y pegatinas\n\n- Ajustado❝El límite de pegatinas guardadas aumenta a 500. Al alcanzar el límite, los duplicados se siguen reconociendo.",
+          "zh-cn": "### 刷分记录\n\n- 修复❝主机和客机都会在各自设备上保存剧情模式的刷分记录，纯街机和纯对战不会写入。\n\n### 文字聊天与表情\n\n- 调整❝表情包收藏上限提高到 500 个，达到上限后仍可识别重复收藏。",
+          "zh-tw": "### 刷分記錄\n\n- 修正❝主機和客機都會在各自裝置上儲存劇情模式的刷分記錄，純街機和純對戰不會寫入。\n\n### 文字聊天與表情\n\n- 調整❝表情包收藏上限提高到 500 個，達到上限後仍可辨識重複收藏。",
+          "ru": "### История очков\n\n- Исправлено❝Теперь хост и гости сохраняют историю очков кампании локально на своих устройствах. Матчи в аркаде и Versus не записываются.\n\n### Текстовый чат и стикеры\n\n- Изменено❝Лимит сохранённых стикеров увеличен до 500. При достижении лимита дубликаты по-прежнему распознаются.",
+          "ja-jp": "### スコア記録\n\n- 修正❝キャンペーンモードのスコア記録が、ホストとゲストそれぞれの端末にローカル保存されるようになりました。アーケードやバーサスモードの試合は記録されません。\n\n### テキストチャットとスタンプ\n\n- 調整❝スタンプのお気に入り登録上限が500個になりました。上限に達しても重複したスタンプを判別できます。",
+          "pl": "### Historia wyników\n\n- Naprawiono❝Gospodarz i goście zapisują teraz lokalnie własne wyniki trybu kampanii. Mecze w trybie Arcade i Versus nie są zapisywane.\n\n### Czat tekstowy i naklejki\n\n- Zmieniono❝Limit zapisanych naklejek wzrósł do 500. Po osiągnięciu limitu duplikaty są nadal rozpoznawane.",
+          "pt-br": "### Histórico de pontuações\n\n- Corrigido❝Agora o anfitrião e os convidados salvam localmente seus próprios registros de pontuação do modo Campanha. Partidas em Arcade e Versus não são registradas.\n\n### Chat de texto e figurinhas\n\n- Ajustado❝O limite de figurinhas salvas aumenta para 500. Ao atingir o limite, as duplicadas continuam sendo reconhecidas."
+        },
+        "tag": "v2.1.3-beta.2",
+        "version": "2.1.3.2",
+        "assets": [
+          {
+            "name": "HostUtilities.zip",
+            "size": 2684778,
+            "sha256": "cb798f02fb8263e0d9545f985a0de4e630957b92ce2bc94229d920737a442853"
+          }
+        ],
+        "publishedAt": "2026-12-23T14:38:51Z"
+      },
+      {
+        "minResourceVersion": "1.0.3",
+        "resourceFormat": 1,
+        "changelogs": {
           "en-us": "### Arcade matchmaking and room list\n- Fixed❝Once a blocked host is identified, matchmaking skips their rooms and the room list hides them. This applies to both temporary and permanent blocks.\n- Fixed❝If the host is unknown during the search, the mod checks again after entering the Steam lobby. If you blocked the host, you leave the lobby before joining the game.\n\n### Latency display in the top right\n- Improved❝Your own slot is hidden. When you’re a guest, the first row always shows the host’s slot and your latency to the host. Other teammates appear in slot order.",
           "de": "### Arcade-Spielersuche und Raumliste\n- Behoben❝Sobald ein blockierter Gastgeber erkannt wird, überspringt die Spielersuche seine Räume und die Raumliste blendet sie aus. Das gilt für vorübergehende und dauerhafte Blockierungen.\n- Behoben❝Ist der Gastgeber bei der Suche unbekannt, prüft die Mod nach dem Betreten der Steam-Lobby erneut, wer den Raum leitet. Hast du den Gastgeber blockiert, verlässt du die Lobby vor dem Spielbeitritt.\n\n### Latenzanzeige oben rechts\n- Verbessert❝Deine eigene Platznummer wird ausgeblendet. Als Gast siehst du in der ersten Zeile immer die Platznummer des Gastgebers und deine Latenz zu ihm. Die übrigen Mitspieler folgen nach Platznummer.",
           "fr": "### Recherche de partie et liste des salons en Arcade\n- Correction❝Dès qu’un hôte bloqué est identifié, la recherche automatique ignore ses salons et la liste les masque. Cela vaut pour les blocages temporaires et permanents.\n- Correction❝Si l’hôte est inconnu lors de la recherche, le mod vérifie son identité à l’entrée dans le salon Steam. Si vous l’avez bloqué, vous quittez le salon avant de rejoindre la partie.\n\n### Affichage de la latence en haut à droite\n- Amélioration❝Votre numéro de place est masqué. Si vous jouez en tant qu’invité, la première ligne affiche toujours le numéro de place de l’hôte et votre latence avec lui. Les autres joueurs sont classés par numéro de place.",
@@ -349,35 +377,6 @@
           }
         ],
         "publishedAt": "2026-11-17T19:11:22Z"
-      },
-      {
-        "minResourceVersion": "1.0.3",
-        "resourceFormat": 1,
-        "forceUpdate": false,
-        "changelogs": {
-          "en-us": "Adjusted one-click exit to prioritize the game's native exit behavior in the lobby, on the world map, and in levels, and to choose an exit path based on the current state while loading.\nFixed room-state cleanup during exit, preserving invitations and explicitly retained teammates according to the unmodded game's rules.\nImproved update-check notifications; SteamID now makes at most three attempts.",
-          "de": "Die Logik für „Sofort verlassen“ wurde angepasst: In der Lobby, auf der Weltkarte und in Levels wird bevorzugt die spielinterne Verlassen-Funktion verwendet. Während des Ladens richtet sich der Weg zum Verlassen nach dem aktuellen Zustand.\nDie Bereinigung des Raumzustands beim Verlassen wurde korrigiert. Eingeladene Mitspieler und ausdrücklich zum Behalten ausgewählte Teammitglieder bleiben nach den Regeln des Originalspiels erhalten.\nDie Hinweise der Updateprüfung wurden verbessert. Der Abruf von SteamID wird höchstens dreimal versucht.",
-          "fr": "Ajuste la sortie en un clic : dans le salon, sur la carte du monde et dans les niveaux, elle privilégie la procédure de sortie native du jeu ; pendant le chargement, elle choisit la méthode de sortie selon l’état actuel.\nCorrige le nettoyage de l’état du salon lors de la sortie : les joueurs invités et les coéquipiers explicitement conservés le restent selon les règles du jeu d’origine.\nAméliore les messages de recherche de mises à jour : jusqu’à trois tentatives pour obtenir SteamID.",
-          "it": "Modificata la logica dell'uscita rapida: nella lobby, sulla mappa del mondo e nei livelli viene data priorità alla procedura di uscita nativa del gioco; durante il caricamento, il percorso di uscita viene scelto in base allo stato corrente.\nCorretta la pulizia dello stato della stanza durante l'uscita: gli invitati e i compagni di squadra esplicitamente mantenuti vengono conservati secondo le regole del gioco originale.\nMigliorati gli avvisi di controllo degli aggiornamenti: il recupero di SteamID viene tentato al massimo 3 volte.",
-          "ko-kr": "원클릭 나가기 로직을 조정했습니다. 로비, 월드 맵, 스테이지에서는 게임 기본 나가기 기능을 우선 사용하고, 로딩 중에는 현재 상태에 따라 나가기 경로를 선택합니다.\n나가는 과정의 방 상태 정리를 수정해 게임 기본 규칙에 따라 초대와 명시적으로 유지하도록 한 팀원을 보존합니다.\n업데이트 확인 안내를 개선하고 SteamID 가져오기는 최대 3번 시도하도록 했습니다.",
-          "es": "Se ajusta la salida con una tecla: en la sala, el mapa del mundo y los niveles se da prioridad a la función de salida original del juego; durante la carga, se elige la ruta de salida según el estado actual.\nSe corrige la limpieza del estado de la sala al salir: se conservan las invitaciones y los compañeros que se hayan elegido expresamente, siguiendo las reglas originales del juego.\nSe mejoran los avisos de comprobación de actualizaciones: se intenta obtener SteamID un máximo de 3 veces.",
-          "zh-cn": "调整一键退出逻辑，大厅、世界地图和关卡优先使用游戏原生退出，加载期间根据当前状态选择退出路径。\n修复退出过程中的房间状态清理，按原版规则保留邀请及明确保留的队友。\n优化更新检测提示，SteamID 获取最多尝试3次。",
-          "zh-tw": "調整一鍵退出邏輯，大廳、世界地圖和關卡優先使用遊戲原生的退出流程，載入期間則依目前狀態選擇退出路徑。\n修正退出過程中的房間狀態清理，依原版規則保留受邀加入及明確選擇保留的隊友。\n最佳化更新檢查提示，取得 SteamID 最多嘗試 3 次。",
-          "ru": "Изменена логика быстрого выхода: в лобби, на карте мира и на уровне в первую очередь используется штатный выход игры; во время загрузки способ выхода выбирается по текущему состоянию.\nИсправлена очистка состояния комнаты при выходе: приглашённые игроки и участники, которых явно решили оставить, сохраняются по правилам оригинальной игры.\nУлучшены уведомления о проверке обновлений: попытка получить SteamID выполняется не более трёх раз.",
-          "ja-jp": "ワンクリック退出の処理を調整し、ロビー、ワールドマップ、ステージではゲーム標準の退出処理を優先するようにしました。ロード中は現在の状態に応じて退出経路を選択します。\n退出時のルーム状態のクリーンアップを修正し、ゲーム標準のルールに従って、招待されたメンバーと明示的に残すことを選んだチームメンバーを保持します。\nアップデート確認の通知を改善し、SteamID の取得を最大3回試みるようにしました。",
-          "pl": "Zmieniono działanie szybkiego wyjścia: w lobby, na mapie świata i na poziomach w pierwszej kolejności używana jest wbudowana funkcja opuszczania gry, a podczas ładowania ścieżka wyjścia zależy od bieżącego stanu.\nNaprawiono czyszczenie stanu pokoju przy wychodzeniu. Zaproszeni gracze oraz członkowie drużyny wyraźnie wskazani do zachowania pozostają w pokoju zgodnie z zasadami oryginalnej gry.\nUlepszono komunikaty o sprawdzaniu aktualizacji. Pobranie SteamID jest podejmowane najwyżej 3 razy.",
-          "pt-br": "Ajusta a saída com um clique: no lobby, no mapa-múndi e nas fases, prioriza o processo nativo de saída do jogo; durante o carregamento, escolhe o caminho de saída conforme o estado atual.\nCorrige a limpeza do estado da sala durante a saída, preservando convites e colegas de equipe explicitamente mantidos conforme as regras do jogo original.\nMelhora os avisos da verificação de atualizações: a obtenção de SteamID faz no máximo três tentativas."
-        },
-        "tag": "v2.0.2-beta.2",
-        "version": "2.0.2.2",
-        "assets": [
-          {
-            "name": "HostUtilities.zip",
-            "size": 430430,
-            "sha256": "f178730a568a6481944fdbc97278d553e76522db3650a03073cc80065ea7ea33"
-          }
-        ],
-        "publishedAt": "2026-11-17T18:00:23Z"
       }
     ]
   },
